@@ -1,5 +1,7 @@
 # codex-statusline
 
+[中文说明](README.zh-CN.md)
+
 A tiny local statusline helper for OpenAI Codex CLI sessions.
 
 ![Codex statusline showing session name, model, context usage, token usage, and limits](assets/codex-statusline-demo.png)
