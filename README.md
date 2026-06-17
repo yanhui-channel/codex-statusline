@@ -2,6 +2,8 @@
 
 A tiny local statusline helper for OpenAI Codex CLI sessions.
 
+![Codex statusline showing session name, model, context usage, token usage, and limits](assets/codex-statusline-demo.png)
+
 It reads your local Codex state and prints a compact one-line summary with the current thread title, model, token usage, cached input tokens, cache hit rate, reasoning output tokens, context usage, and rate-limit reset times.
 
 ```text
